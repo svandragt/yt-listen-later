@@ -1,4 +1,4 @@
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 # ffmpeg does the audio extraction; tini reaps the ffmpeg children yt-dlp spawns
 # so a `docker stop` mid-download doesn't leave zombies behind.
